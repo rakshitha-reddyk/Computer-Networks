@@ -9,3 +9,7 @@ Aim: To develop a DNS-based client-server application that accepts domain name q
 -Create a server that accepts domain-name queries and resolves them.                                                 
 -Create a client that sends a query and displays the server's response.                                                   
 
+
+## Output Screenshot
+
+![DNS Output](output.png)
